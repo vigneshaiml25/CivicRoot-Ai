@@ -79,6 +79,15 @@ Open **http://127.0.0.1:8000/docs** for interactive API documentation.
 On first start the app creates the database tables, the default departments and one admin account
 (taken from `ADMIN_EMAIL` / `ADMIN_PASSWORD` in `.env`). **Change these before any real use.**
 
+## Demo accounts (created on first start)
+| Role | Email | Password |
+|---|---|---|
+| Admin | value of `ADMIN_EMAIL` | value of `ADMIN_PASSWORD` |
+| Officers (one per department) | `roads@example.com`, `water@example.com`, `sanitation@example.com`, `electricity@example.com`, `parks@example.com`, `other@example.com` | `Officer@123` |
+
+Admins oversee (dashboard, create officers). Only the officers of a department work on its complaints, and only
+the citizen who reported a problem can confirm the fix. Change these passwords before any real use.
+
 ## Quick demo flow (in /docs)
 1. Register a citizen (`POST /auth/register`) and log in (**Authorize** button).
 2. Report a problem (`POST /complaints`) - note the department, priority score and its factors.
@@ -96,6 +105,9 @@ On first start the app creates the database tables, the default departments and 
 
 The current versions are simple rule-based placeholders (keywords and text overlap within 200 m). To use
 the trained models, replace the body of these two functions; the rest of the backend does not change.
+
+## AI features
+See [docs/ML_INTEGRATION.md](docs/ML_INTEGRATION.md). Run `python evaluate_ml.py test_photos` to measure the AI.
 
 ## API guide
 See [docs/API_GUIDE.md](docs/API_GUIDE.md).

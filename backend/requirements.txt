@@ -6,5 +6,10 @@ PyJWT
 bcrypt
 python-multipart
 python-dotenv
-# Only needed if you switch DATABASE_URL to PostgreSQL:
-# psycopg2-binary
+pillow
+# Image model (CLIP): pip install torch transformers
+# torch
+# transformers
+# Optional extras:
+#   multilingual text AI (Hindi/Kannada...):  pip install sentence-transformers
+#   learned fix-time model (after 15 closed complaints):  pip install scikit-learn

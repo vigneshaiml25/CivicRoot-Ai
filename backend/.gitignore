@@ -1,0 +1,20 @@
+# virtual environment
+venv/
+.venv/
+
+# secrets and local data
+.env
+*.db
+uploads/*
+!uploads/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
